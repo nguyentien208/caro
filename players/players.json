@@ -1,0 +1,46 @@
+{
+    "d717d74737d639d86b72879d2c0bb8bc": {
+        "id": "d717d74737d639d86b72879d2c0bb8bc",
+        "name": "Ti\u1ebfp top 1",
+        "rating": 1000,
+        "games_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "created_at": 1762328818,
+        "last_played": 1762328837
+    },
+    "98e16f1f7b746d65455b5c6b6c5f1c21": {
+        "id": "98e16f1f7b746d65455b5c6b6c5f1c21",
+        "name": "Ti\u1ebfp top 2",
+        "rating": 1000,
+        "games_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "created_at": 1762328864,
+        "last_played": 1762328864
+    },
+    "9d1710556324b4e62d06ab0ca0fb5b49": {
+        "id": "9d1710556324b4e62d06ab0ca0fb5b49",
+        "name": "ti\u1ebfn t1",
+        "rating": 1000,
+        "games_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "created_at": 1762329056,
+        "last_played": 1762329392
+    },
+    "f7d73ee1d6c38e4edc8205518c387a40": {
+        "id": "f7d73ee1d6c38e4edc8205518c387a40",
+        "name": "Ti\u1ebfn \u0111\u1eb9p trai",
+        "rating": 1000,
+        "games_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "created_at": 1762329129,
+        "last_played": 1762329411
+    }
+}

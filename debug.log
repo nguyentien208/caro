@@ -1,0 +1,7 @@
+[2025-11-05 08:15:19] Debug script started
+[2025-11-05 08:15:19] Testing basic JSON output...
+[2025-11-05 08:15:19] JSON encode result: {"test":"success"}
+[2025-11-05 08:15:19] Testing file operations...
+[2025-11-05 08:15:19] File write result: SUCCESS
+[2025-11-05 08:15:19] File read result: {"debug":true,"time":1762330519}
+[2025-11-05 08:15:19] Debug script completed

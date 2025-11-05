@@ -1,0 +1,29 @@
+RewriteEngine On
+
+# Enable error handling
+php_flag display_errors Off
+php_flag log_errors On
+php_value error_log error.log
+
+# Increase limits
+php_value max_execution_time 30
+php_value memory_limit 128M
+php_value post_max_size 8M
+php_value upload_max_filesize 8M
+
+# Security headers
+Header always set X-Content-Type-Options nosniff
+Header always set X-Frame-Options DENY
+Header always set X-XSS-Protection "1; mode=block"
+
+# Handle CORS for API files
+<FilesMatch "\.(php)$">
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type"
+</FilesMatch>
+
+# Custom error pages
+ErrorDocument 500 "Internal Server Error - Please try again"
+ErrorDocument 502 "Bad Gateway - Server temporarily unavailable"
+ErrorDocument 503 "Service Unavailable - Please try again later"
